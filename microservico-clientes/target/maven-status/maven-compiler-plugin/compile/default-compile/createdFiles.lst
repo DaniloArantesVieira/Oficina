@@ -1,0 +1,10 @@
+br\com\oficina\clientes\repository\ClienteRepository.class
+br\com\oficina\clientes\dto\ClienteResponse.class
+br\com\oficina\clientes\exception\RegraNegocioException.class
+br\com\oficina\clientes\model\Cliente.class
+br\com\oficina\clientes\controller\ClienteController.class
+br\com\oficina\clientes\exception\RecursoNaoEncontradoException.class
+br\com\oficina\clientes\exception\ApiExceptionHandler.class
+br\com\oficina\clientes\service\ClienteService.class
+br\com\oficina\clientes\ClientesApplication.class
+br\com\oficina\clientes\dto\ClienteRequest.class

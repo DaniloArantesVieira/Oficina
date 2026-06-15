@@ -1,0 +1,14 @@
+br\com\oficina\agendamentos\model\StatusAgendamento.class
+br\com\oficina\agendamentos\controller\AgendamentoController.class
+br\com\oficina\agendamentos\model\Agendamento.class
+br\com\oficina\agendamentos\client\ClienteClient.class
+br\com\oficina\agendamentos\service\AgendamentoService.class
+br\com\oficina\agendamentos\exception\ApiExceptionHandler.class
+br\com\oficina\agendamentos\exception\RegraNegocioException.class
+br\com\oficina\agendamentos\config\RestTemplateConfig.class
+br\com\oficina\agendamentos\AgendamentosApplication.class
+br\com\oficina\agendamentos\exception\RecursoNaoEncontradoException.class
+br\com\oficina\agendamentos\dto\ClienteResponse.class
+br\com\oficina\agendamentos\repository\AgendamentoRepository.class
+br\com\oficina\agendamentos\dto\AgendamentoRequest.class
+br\com\oficina\agendamentos\dto\AgendamentoResponse.class

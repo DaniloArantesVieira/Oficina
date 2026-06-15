@@ -1,0 +1,33 @@
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+ :: Spring Boot ::               (v2.7.18)
+
+2026-06-15 19:21:41.589  INFO 30496 --- [           main] b.c.o.a.AgendamentosApplication          : Starting AgendamentosApplication v0.0.1-SNAPSHOT using Java 25.0.2 on Danilo with PID 30496 (F:\Area de Trabalho\AREA DE TRABALHO\Faculdade(TRABALHOS)\SisDistrib\Oficina\microservico-agendamentos\target\microservico-agendamentos-0.0.1-SNAPSHOT.jar started by Danilo Arantes in F:\Area de Trabalho\AREA DE TRABALHO\Faculdade(TRABALHOS)\SisDistrib\Oficina\microservico-agendamentos)
+2026-06-15 19:21:41.593  INFO 30496 --- [           main] b.c.o.a.AgendamentosApplication          : No active profile set, falling back to 1 default profile: "default"
+2026-06-15 19:21:42.196  INFO 30496 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-06-15 19:21:42.235  INFO 30496 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 29 ms. Found 1 JPA repository interfaces.
+2026-06-15 19:21:42.782  INFO 30496 --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 8082 (http)
+2026-06-15 19:21:42.791  INFO 30496 --- [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-06-15 19:21:42.791  INFO 30496 --- [           main] org.apache.catalina.core.StandardEngine  : Starting Servlet engine: [Apache Tomcat/9.0.83]
+2026-06-15 19:21:42.858  INFO 30496 --- [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-06-15 19:21:42.859  INFO 30496 --- [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1222 ms
+2026-06-15 19:21:42.887  INFO 30496 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-06-15 19:21:43.091  INFO 30496 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-06-15 19:21:43.103  INFO 30496 --- [           main] o.s.b.a.h2.H2ConsoleAutoConfiguration    : H2 console available at '/h2-console'. Database available at 'jdbc:h2:mem:agendamentosdb'
+2026-06-15 19:21:43.247  INFO 30496 --- [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-06-15 19:21:43.299  INFO 30496 --- [           main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 5.6.15.Final
+2026-06-15 19:21:43.442  INFO 30496 --- [           main] o.hibernate.annotations.common.Version   : HCANN000001: Hibernate Commons Annotations {5.1.2.Final}
+2026-06-15 19:21:43.527  INFO 30496 --- [           main] org.hibernate.dialect.Dialect            : HHH000400: Using dialect: org.hibernate.dialect.H2Dialect
+2026-06-15 19:21:43.957  INFO 30496 --- [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2026-06-15 19:21:43.967  INFO 30496 --- [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-06-15 19:21:44.473  WARN 30496 --- [           main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-06-15 19:21:44.912  INFO 30496 --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 8082 (http) with context path ''
+2026-06-15 19:21:44.925  INFO 30496 --- [           main] b.c.o.a.AgendamentosApplication          : Started AgendamentosApplication in 3.742 seconds (JVM running for 4.075)
+2026-06-15 19:22:03.351  INFO 30496 --- [nio-8082-exec-2] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-06-15 19:22:03.352  INFO 30496 --- [nio-8082-exec-2] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-06-15 19:22:03.353  INFO 30496 --- [nio-8082-exec-2] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
